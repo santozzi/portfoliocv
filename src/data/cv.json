@@ -1,0 +1,217 @@
+{
+  "personal": {
+    "name": "Sergio Antozzi",
+    "roles": [
+      "Desarrollador Full Stack",
+      "Administrador de Sistemas"
+    ],
+    "summary": "Desarrollador Full Stack y administrador de sistemas con experiencia en la implementación de soluciones orientadas a mejorar la eficiencia y eficacia de procesos administrativos. Especializado en el desarrollo con Node.js, JavaScript, HTML, CSS y MySQL, así como en la gestión de bases de datos (MongoDB, Neo4j) y frameworks modernos (React, TypeScript). Responsable de la modernización de sitios web institucionales, el mantenimiento de servidores y la implementación de infraestructura escalable con Docker y Proxmox.",
+    "contact": {
+      "phone": "+54 (291) 5204590",
+      "email": "santozzi@gmail.com",
+      "location": "Bahía Blanca, Argentina"
+    },
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/sergio-antozzi-961891173/",
+      "github": "https://github.com/santozzi"
+    }
+  },
+  "skills": {
+    "frontend": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "NestJS",
+      "Django",
+      "Python",
+      "Java"
+    ],
+    "database": [
+      "MySQL",
+      "MongoDB",
+      "Neo4j"
+    ],
+    "infrastructure": [
+      "Docker",
+      "Proxmox",
+      "Ubuntu",
+      "WSL",
+      "Bash"
+    ]
+  },
+  "courses": {
+    "total": 59,
+    "description": "Formación continua y autodidacta en plataformas líderes.",
+    "platforms": [
+      "Udemy",
+      "Platzi",
+      "CoderHouse",
+      "LinkedIn Learning"
+    ],
+    "topics": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "MySQL",
+      "MongoDB",
+      "Docker",
+      "Node.js",
+      "NestJS",
+      "Django",
+      "Python",
+      "Java"
+    ],
+    "list": [
+      {
+        "title": "React: De cero a experto",
+        "platform": "Udemy",
+        "year": "2024"
+      },
+      {
+        "title": "Node.js - The Complete Guide",
+        "platform": "Udemy",
+        "year": "2024"
+      },
+      {
+        "title": "TypeScript: Tu completa guía y manual de mano",
+        "platform": "Udemy",
+        "year": "2023"
+      },
+      {
+        "title": "Principios SOLID y Clean Code",
+        "platform": "Udemy",
+        "year": "2023"
+      },
+      {
+        "title": "Docker: Guía práctica para desarrolladores",
+        "platform": "Udemy",
+        "year": "2023"
+      },
+      {
+        "title": "Master en Python: Aprender Python 3, Django, Flask y Tkinter",
+        "platform": "Udemy",
+        "year": "2022"
+      },
+      {
+        "title": "Curso Profesional de Git y GitHub",
+        "platform": "Platzi",
+        "year": "2022"
+      },
+      {
+        "title": "Curso de Fundamentos de Bases de Datos",
+        "platform": "Platzi",
+        "year": "2022"
+      },
+      {
+        "title": "Curso de Estructuras de Datos con JavaScript",
+        "platform": "Platzi",
+        "year": "2021"
+      },
+      {
+        "title": "Desarrollo Web Completo con HTML5, CSS3, JS AJAX PHP y MySQL",
+        "platform": "Udemy",
+        "year": "2021"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "name": "Inglés",
+      "level": "B1",
+      "description": "Lectura de documentación técnica"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Universidad Nacional del Sur",
+      "role": "Administrador de sistemas y desarrollador (Cat 5)",
+      "period": "Agosto 2024 – Presente",
+      "description": "Responsable de la modernización y optimización del sitio web institucional, desarrollando soluciones full stack. A cargo del mantenimiento de servidores y del diseño de infraestructura con Docker y Proxmox."
+    },
+    {
+      "company": "Universidad Nacional del Sur",
+      "role": "Técnico informático (Cat 7)",
+      "period": "Enero 2023 – Agosto 2024",
+      "description": "Técnico informático a cargo de 5 gabinetes de computación, mantenimiento, reparación y configuración de servidores."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Tecnológica Nacional – FRBB",
+      "title": "Técnico Universitario en Programación",
+      "period": "Marzo 2023 - Diciembre 2025",
+      "status": "Completada (Promedio: 8,79)"
+    },
+    {
+      "institution": "UTN.BA",
+      "title": "Diplomatura en Diseño Web Full Stack",
+      "period": "Noviembre 2023 – Julio 2024",
+      "status": "Aprobado (Módulos 1 y 2)"
+    },
+    {
+      "institution": "Universidad Nacional del Sur",
+      "title": "Licenciatura en Computación",
+      "period": "N/A",
+      "status": "Dos años realizados"
+    }
+  ],
+  "teaching": [
+    {
+      "subject": "Ayudante de Cátedra – Programación 4",
+      "institution": "Universidad Tecnológica Nacional",
+      "period": "Agosto 2025 – Diciembre 2025",
+      "details": "Fullstack con Node.js, React.js, HTML, CSS, JS, TypeScript y WebSocket. Curso híbrido de 130 alumnos."
+    },
+    {
+      "subject": "Ayudante de Cátedra – Programación 3 / Bases de Datos II",
+      "institution": "Universidad Tecnológica Nacional",
+      "period": "Marzo 2025 – Julio 2025",
+      "details": "Node.js, React.js, MySQL, MongoDB, Neo4j."
+    },
+    {
+      "subject": "Ayudante de Cátedra – Arquitectura y Sistemas Operativos",
+      "institution": "Universidad Tecnológica Nacional",
+      "period": "Marzo 2024 – Julio 2024",
+      "details": "Docker, Ubuntu, WSL, Race Condition, Bash, Python, C."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Popcornia",
+      "category": "ReactJS",
+      "url": "https://santozzi.github.io/popcornia/",
+      "repo": null
+    },
+    {
+      "name": "Pokedex",
+      "category": "ReactJS",
+      "url": "https://santozzi.github.io/pokedex/",
+      "repo": null
+    },
+    {
+      "name": "Universo 3D",
+      "category": "ReactJS",
+      "url": "https://santozzi.github.io/universo3d/",
+      "repo": null
+    },
+    {
+      "name": "Busca Caracoles",
+      "category": "ReactJS",
+      "url": "https://santozzi.github.io/buscacaracoles/",
+      "repo": null
+    },
+    {
+      "name": "PromoBackend",
+      "category": "Backend",
+      "url": "https://github.com/santozzi/promobackend",
+      "repo": "https://github.com/santozzi/promobackend"
+    }
+  ]
+}
