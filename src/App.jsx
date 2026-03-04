@@ -11,6 +11,7 @@ function App() {
     <div className="app">
       <Header />
       <main>
+        
         <Hero />
         <Projects />
         <Courses />
