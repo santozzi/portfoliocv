@@ -19,7 +19,7 @@ const Hero = () => {
                 <p className="summary">{summary}</p>
 
                 <div className="cta-group">
-                    <a href="#projects" className="btn btn-primary">Ver Proyectos2</a>
+                    <a href="#projects" className="btn btn-primary">Ver Proyectos</a>
                     <a href="#contact" className="btn btn-outline">Contactar</a>
                 </div>
             </div>
